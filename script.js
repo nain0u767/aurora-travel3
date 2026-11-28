@@ -1,13 +1,26 @@
-document.addEventListener("DOMContentLoaded", () => {
-  // Preloader
-  const preloader = document.querySelector(".preloader");
-  if (preloader) {
-    const hidePreloader = () => preloader.classList.add("hidden");
-    if (document.readyState === "complete") hidePreloader();
-    else window.addEventListener("load", hidePreloader, { once: true });
-    setTimeout(hidePreloader, 1800); // не оставляем заставку на экране надолго
-  }
+// Preloader
+const preloader = document.querySelector(".preloader");
 
+function hidePreloader() {
+    if (!preloader) return;
+
+    preloader.style.opacity = "0";
+    preloader.style.visibility = "hidden";
+    preloader.style.pointerEvents = "none";
+
+    setTimeout(() => {
+        preloader.remove();
+    }, 500);
+}
+
+if (preloader) {
+    if (document.readyState === "complete") {
+        hidePreloader();
+    } else {
+        window.addEventListener("load", hidePreloader, { once: true });
+        setTimeout(hidePreloader, 2500);
+    }
+}
   // Header on scroll
   const header = document.querySelector(".header");
   const updateHeader = () => header?.classList.toggle("scrolled", window.scrollY > 40);
