@@ -73,3 +73,6 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}b
 .search-section{margin-top:-22px}.search-panel{grid-template-columns:1fr;padding:20px}.search-button{width:100%}.section-heading{align-items:flex-start;flex-direction:column}.tours-grid,.destination-grid{grid-template-columns:1fr}.tour-image{height:245px}.about-grid{grid-template-columns:1fr}.about-image img{height:340px}.about-features{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr;gap:30px}.footer-about{grid-column:1/-1}.footer-bottom{flex-direction:column}.page-hero{padding:145px 0 65px;min-height:340px}.destination-card{height:330px}}
 @media(max-width:400px){.logo{font-size:20px}.hero-stats{gap:16px}.about-features,.footer-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+.preloader {
+    display: none !important;
+}
